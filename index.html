@@ -106,6 +106,10 @@ details p{color:var(--sub);margin-top:10px}
 .final p{color:#d8cbbd;margin:8px 0 22px}
 footer{padding:32px 0;color:var(--sub);font-size:13px}
 footer a{color:inherit;text-decoration:underline;margin-right:14px}
+.hero-cta{margin-top:18px}
+.hero-worry{margin-top:30px;font-size:clamp(20px,4.4vw,28px);font-weight:800;line-height:1.4;letter-spacing:-.01em}
+.hero-how{margin-top:8px;color:var(--sub);max-width:620px}
+@media(max-width:700px){.hero-cta .btn{flex:1;padding:14px 8px;font-size:16px;white-space:nowrap}}
 .hero-quote{margin:22px 0 0;padding:14px 18px;background:#fff;border-left:5px solid var(--wood);border-radius:12px;font-weight:700;font-size:17px;max-width:520px}
 .hero-quote cite{display:block;font-style:normal;font-weight:500;font-size:13px;color:var(--sub);margin-top:4px}
 .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0 22px;max-width:560px}
@@ -136,15 +140,21 @@ footer a{color:inherit;text-decoration:underline;margin-right:14px}
 
 <main>
 <div class="wrap hero">
-  <p class="eyebrow">광주 수완지구에서 아이랑 실내체험 하기 좋은 키즈 원데이클래스</p>
-  <h1>조금만 막혀도 포기하던 아이가,<br>끝까지 방법을 찾아요</h1>
-  <p class="lead">아이가 만들고 싶은 것을 직접 기획하고, 진짜 도구로 끝까지 만들어 봐요. 정해진 키트를 따라 하는 수업이 아니에요.</p>
+  <p class="eyebrow">광주 수완지구 어린이 만들기 체험</p>
+  <h1>생각이 현실이 되는<br>어린이공방</h1>
+  <p class="lead">“이거 만들고 싶어!” 하던 그거, 진짜로 만들어서 집에 가져가요.</p>
+  <div class="cta hero-cta">
+    <a class="btn green big" href="https://naver.me/xllaguEA" target="_blank" rel="noopener">네이버 예약</a>
+    <a class="btn talk big" href="https://talk.naver.com/profile/wm2ubm8/form/1" target="_blank" rel="noopener">톡톡으로 물어보기</a>
+  </div>
   <div class="hero-img">
     <img class="inside" src="사진/공방내부.jpg?v=5" alt="소년공방 작업실 내부">
     <img class="work" src="사진/작품_토끼가발.jpg" alt="직접 만든 토끼 가발과 인형을 든 아이">
     <img class="work" src="사진/작품_뿔소녀피규어.jpg" alt="아이가 만든 뿔 달린 캐릭터 인형">
     <img class="work" src="사진/작품_날개괴물.jpg" alt="아이가 만든 날개 달린 괴물">
   </div>
+  <p class="hero-worry">조금만 막혀도 포기하던 아이가,<br>끝까지 방법을 찾아요</p>
+  <p class="hero-how">아이가 만들고 싶은 것을 직접 기획하고, 진짜 도구로 끝까지 만들어 봐요. 정해진 키트를 따라 하는 수업이 아니에요.</p>
   <blockquote class="hero-quote">“학원이라면 질색하는 아이가<br>공방 가는 날은 손꼽아 기다려요”<cite>네이버 플레이스 방문자 리뷰</cite></blockquote>
   <div class="proof">
     <div><b>9년</b><span>공방 운영</span></div>
@@ -153,7 +163,6 @@ footer a{color:inherit;text-decoration:underline;margin-right:14px}
   </div>
   <div class="cta">
     <a class="btn main big" href="tel:0629541079">전화로 체험 예약하기</a>
-    <a class="btn green" href="https://naver.me/xllaguEA" target="_blank" rel="noopener">네이버 예약·길찾기</a>
   </div>
   <p class="soft">예약이 아니어도 괜찮아요. <a href="https://talk.naver.com/profile/wm2ubm8/form/1" target="_blank" rel="noopener">톡톡으로 먼저 물어보기</a></p>
   <p class="promise">수업 중에는 전화를 못 받을 수 있어요. 톡톡 남겨 주시면 수업 끝나고 연락드려요.</p>
@@ -390,7 +399,7 @@ footer a{color:inherit;text-decoration:underline;margin-right:14px}
   function rnd(a,b){ return a + Math.random()*(b-a); }
 
   if (v === '7') {
-    add('<p class="i-title">소년공방<small>오늘은 어떤 재료로 만들까?</small></p>' +
+    add('<p class="i-title">소년공방<small>오늘은 뭘 만들고 싶어?</small></p>' +
       '<svg id="i7-basket" viewBox="0 0 150 110"><path d="M10 30h130l-14 74H24z" fill="#c8955b"/>' +
       '<path d="M18 46h114M22 64h106M26 82h98" stroke="#9c6b36" stroke-width="5"/><path d="M40 30l8 74M75 30v74M110 30l-8 74" stroke="#a8743c" stroke-width="4"/>' +
       '<rect x="4" y="22" width="142" height="14" rx="7" fill="#9c6b36"/></svg>');
